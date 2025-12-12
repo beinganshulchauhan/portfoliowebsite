@@ -6,7 +6,7 @@ This project represents who I am as a developer — my skills, my work, my proje
 This portfolio is crafted with a focus on responsiveness, accessibility, and performance, ensuring a smooth experience across all devices.
 
 ---
-<img src="https://github.com/beinganshulchauhan/portfoliowebsite/blob/e63e38fbac8a6cabcb08c1eb60d005d5b54a5838/IMG_4117.jpeg">
+<img src="https://github.com/beinganshulchauhan/portfoliowebsite/blob/e63e38fbac8a6cabcb08c1eb60d005d5b54a5838/IMG_4117.jpeg" width="100%">
 
 ## ✨ Highlights
 
@@ -16,6 +16,11 @@ This portfolio is crafted with a focus on responsiveness, accessibility, and per
 - **Optimized contact and social links section**  
 - **Reusable and well-structured codebase**  
 - **SEO-ready with meta descriptions and tags**  
+
+---
+
+## 🌐 Live Demo  
+👉 **https://portfoliowebsite-six-steel.vercel.app/**
 
 ---
 
@@ -30,7 +35,7 @@ This portfolio is crafted with a focus on responsiveness, accessibility, and per
 - **Footer with quick links**
 
 ---
-img< src="https://github.com/beinganshulchauhan/portfoliowebsite/blob/e63e38fbac8a6cabcb08c1eb60d005d5b54a5838/IMG_4116.jpeg">
+<img src="https://github.com/beinganshulchauhan/portfoliowebsite/blob/e63e38fbac8a6cabcb08c1eb60d005d5b54a5838/IMG_4116.jpeg" width="100%">
 
 ## 🛠️ Technologies Used
 
